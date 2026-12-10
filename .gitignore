@@ -4,3 +4,14 @@
 *.key
 secrets/
 *.token
+
+# stable_scan build artifacts
+/build/
+*.o
+*.a
+*.so
+/stable_scan
+/test_stable_scan
+/bench-results.txt
+__pycache__/
+*.pyc
